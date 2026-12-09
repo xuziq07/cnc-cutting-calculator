@@ -1,2 +1,40 @@
-# cnc-cutting-calculator
-A Python-based CNC cutting parameter calculator for mechanical engineering applications.
+
+# CNC 切削參數計算器
+CNC Cutting Parameter Calculator
+
+## 製作動機
+
+在學習 CNC 車床及銑床加工的過程中，
+了解到主軸轉速、進給速度與切削速度之間的關係。
+因此嘗試運用 Python 將機械加工公式轉換成
+可以直接輸入參數的計算工具，
+並透過表格及圖表觀察不同切削條件下的變化。
+
+## 主要功能
+
+- 車削與銑削加工模式
+- 主軸轉速計算
+- 進給速度計算
+- 理論加工時間估算
+- 公式與計算過程顯示
+- 不同切削速度之參數比較
+- 切削參數關係圖
+
+## 使用工具
+
+- Python：工程公式與數值計算
+- Pandas：資料整理與分析
+- Streamlit：互動式網頁介面
+- GitHub：程式碼管理
+
+## 網站連結
+
+https://cnc-cutting-calculator.streamlit.app/
+
+## 開發說明
+
+本專案使用 AI 輔助程式撰寫，
+並透過操作測試與公式驗算進行確認。
+
+本工具僅供機械加工學習及理論估算使用，
+實際加工須依材料、刀具及機台條件調整。
